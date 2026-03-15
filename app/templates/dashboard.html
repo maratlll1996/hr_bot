@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>HR Dashboard</h2>
+    <ul>
+      {% for c in items %}
+        <li>
+          <a href="/candidate/{{c.id}}">{{ c.full_name or "Candidate" }} (tg={{c.tg_user_id}})</a>
+          — {{ c.created_at }}
+        </li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>

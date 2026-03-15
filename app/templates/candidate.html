@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>Candidate #{{ cand.id }}</h2>
+
+    <h3>Answers</h3>
+    <pre>{{ answers | tojson(indent=2) }}</pre>
+
+    <h3>Baseline</h3>
+    <pre>{{ baseline | tojson(indent=2) }}</pre>
+
+    <h3>LLM</h3>
+    <pre>{{ llm | tojson(indent=2) }}</pre>
+
+    <p><a href="/">Back</a></p>
+  </body>
+</html>
